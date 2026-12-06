@@ -1,0 +1,49 @@
+@import "@heroui/styles";
+
+@layer base {
+  :root {
+    --hc-canvas: #f8fafc;
+    --hc-surface: #ffffff;
+    --hc-surface-subtle: #f1f5f9;
+    --hc-border: #e2e8f0;
+    --hc-ink: #0f172a;
+    --hc-ink-muted: #475569;
+    --hc-teal: #0d9488;
+    --hc-teal-dark: #0f766e;
+    --hc-blue: #0369a1;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--hc-canvas);
+    color: var(--hc-ink);
+    font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-mono-tabular {
+  font-family: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
